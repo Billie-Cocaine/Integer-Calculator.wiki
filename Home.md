@@ -1,2 +1,2 @@
-[WIKI](https://billie-cocaine.github.io/C_CULATOR_PBPA2021/html/index.html)
+[WIKI](https://billie-cocaine.github.io/Integer-Calculator/html/index.html)
 
