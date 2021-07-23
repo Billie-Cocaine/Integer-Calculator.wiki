@@ -1,1 +1,1 @@
-**Welcome to the C_CULATOR_PBPA2021 wiki!**
+[WIKI](https://billie-cocaine.github.io/C_CULATOR_PBPA2021/html/index.html)
