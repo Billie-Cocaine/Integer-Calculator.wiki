@@ -1,1 +1,0 @@
-![](https://www.google.com/search?q=calculator.png&client=ubuntu&hs=ACV&channel=fs&sxsrf=ALeKk01CzatUO3F5_ULW1q2JNxEhXbYf3Q:1627012046491&tbm=isch&source=iu&ictx=1&fir=ruRxGI_FsNHh6M%252Cqw32ezncnhT7vM%252C_&vet=1&usg=AI4_-kQBV3BLPHWvOiDl2QtlDdbOsS4h2A&sa=X&ved=2ahUKEwiv8M2YpPjxAhUMTjABHeCjDKsQ9QF6BAgEEAE&biw=1366&bih=618#imgrc=ruRxGI_FsNHh6M)
